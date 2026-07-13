@@ -1,0 +1,6 @@
+{
+  "name": "Chef Mundo",
+  "description": "Gourmet recipe companion and world culinary explorer app. Save favorites, track shopping lists, and master international dishes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
